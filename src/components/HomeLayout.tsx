@@ -66,60 +66,6 @@ export function HomeLayout({ children }: { children: ReactNode }) {
           </div>
 
           <div className="hidden items-center gap-1.5 md:flex">
-            <Button
-              variant="ghost"
-              size="sm"
-              nativeButton={false}
-              render={
-                <a
-                  href={APP_CONFIG.documentation}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={t('layouts.links.documentation_aria_label')}
-                />
-              }
-            >
-              {t('layouts.links.documentation')}
-              <ExternalLink className="size-3.5 text-muted-foreground" aria-hidden="true" />
-            </Button>
-
-            <Button
-              variant="ghost"
-              size="sm"
-              nativeButton={false}
-              render={
-                <a
-                  href="/_docs/scalar"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={t('layouts.links.api_reference')}
-                />
-              }
-            >
-              {t('layouts.links.api_reference')}
-            </Button>
-
-            <Separator orientation="vertical" className="mx-1 h-4 data-vertical:self-center" />
-
-            <Button
-              variant="outline"
-              size="sm"
-              nativeButton={false}
-              render={
-                <a
-                  href={APP_CONFIG.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  title={t('layouts.footer.social.github')}
-                  aria-label={t('layouts.links.github_aria_label')}
-                />
-              }
-            >
-              <SiGithub className="size-3.5" aria-hidden="true" />
-              <Star className="size-3 fill-warning text-warning" aria-hidden="true" />
-              <NumberFlow className="font-mono text-xs tabular-nums" value={rawStats.stars} />
-            </Button>
-
             <SwitchLanguage />
             <SwitchTheme />
           </div>
@@ -242,60 +188,7 @@ export function HomeLayout({ children }: { children: ReactNode }) {
             aria-label={t('layouts.links.resources_aria_label')}
             className="flex flex-wrap justify-center gap-1"
           >
-            {APP_CONFIG.twitter ? (
-              <Button
-                variant="ghost"
-                size="icon-sm"
-                nativeButton={false}
-                render={
-                  <a
-                    href={APP_CONFIG.twitter}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    title={t('layouts.footer.social.twitter')}
-                    aria-label={t('layouts.footer.social.twitter')}
-                  />
-                }
-              >
-                <SiX aria-hidden="true" />
-              </Button>
-            ) : null}
-            {APP_CONFIG.telegram ? (
-              <Button
-                variant="ghost"
-                size="icon-sm"
-                nativeButton={false}
-                render={
-                  <a
-                    href={APP_CONFIG.telegram}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    title={t('layouts.footer.social.telegram')}
-                    aria-label={t('layouts.footer.social.telegram')}
-                  />
-                }
-              >
-                <SiTelegram aria-hidden="true" />
-              </Button>
-            ) : null}
-            {APP_CONFIG.github ? (
-              <Button
-                variant="ghost"
-                size="icon-sm"
-                nativeButton={false}
-                render={
-                  <a
-                    href={APP_CONFIG.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    title={t('layouts.footer.social.github')}
-                    aria-label={t('layouts.footer.social.github')}
-                  />
-                }
-              >
-                <SiGithub aria-hidden="true" />
-              </Button>
-            ) : null}
+           
           </nav>
         </div>
       </footer>
