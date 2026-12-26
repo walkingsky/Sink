@@ -75,6 +75,10 @@
     "testimonials": {
       "title": "Von Nutzern geliebt",
       "subtitle": "Erfahre, was Entwickler über Sink sagen"
+    },
+    "blogroll": {
+      "title": "Blogroll",
+      "subtitle": "Websites, die ich mag"
     }
   }
 }

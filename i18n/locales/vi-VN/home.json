@@ -75,6 +75,10 @@
     "testimonials": {
       "title": "Người dùng yêu thích",
       "subtitle": "Xem các nhà phát triển nói gì về Sink"
+    },
+    "blogroll": {
+      "title": "Blogroll",
+      "subtitle": "Những trang web tôi yêu thích"
     }
   }
 }
