@@ -75,6 +75,10 @@
     "testimonials": {
       "title": "深受用戶喜愛",
       "subtitle": "看看開發者們都怎麼描述 Sink"
+    },
+    "blogroll": {
+      "title": "推荐链接",
+      "subtitle": "友情链接网站"
     }
   }
 }

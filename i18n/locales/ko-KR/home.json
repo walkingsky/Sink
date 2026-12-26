@@ -75,6 +75,10 @@
     "testimonials": {
       "title": "사용자들의 사랑을 받고 있습니다",
       "subtitle": "개발자들이 Sink에 대해 말하는 것을 확인하세요"
+    },
+    "blogroll": {
+      "title": "Blogroll",
+      "subtitle": "Sites I Like"
     }
   }
 }

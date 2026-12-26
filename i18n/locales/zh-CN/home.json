@@ -75,6 +75,10 @@
     "testimonials": {
       "title": "用户好评",
       "subtitle": "看看开发者们怎么说"
+    },
+    "blogroll": {
+      "title": "推荐链接",
+      "subtitle": "友情链接网站"
     }
   }
 }

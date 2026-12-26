@@ -75,6 +75,10 @@
     "testimonials": {
       "title": "Disukai Pengguna",
       "subtitle": "Lihat apa kata developer tentang Sink"
+    },
+    "blogroll": {
+      "title": "Blogroll",
+      "subtitle": "Sites I Like"
     }
   }
 }
